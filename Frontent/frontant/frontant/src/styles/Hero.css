@@ -1,0 +1,27 @@
+.hero{
+    height:60vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+            135deg,
+            #49b6ff,
+            #7fe7dc,
+            #ffd4f0
+    );
+
+    text-align:center;
+}
+
+.hero-overlay h1{
+    font-size:60px;
+    color:white;
+    margin-bottom:20px;
+}
+
+.hero-overlay p{
+    font-size:22px;
+    color:white;
+}

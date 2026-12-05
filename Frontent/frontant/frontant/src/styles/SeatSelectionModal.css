@@ -1,0 +1,507 @@
+/* =========================
+   OVERLAY
+========================= */
+
+.seat-modal-overlay {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.55);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    z-index: 9999;
+
+    backdrop-filter: blur(4px);
+
+    overflow-y: auto;
+}
+
+/* =========================
+   MODAL
+========================= */
+
+.seat-modal {
+
+    width: 85%;
+
+    max-width: 1000px;
+
+    max-height: 92vh;
+
+    overflow-y: auto;
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 28px;
+
+    box-shadow:
+            0 12px 45px rgba(0,0,0,0.25);
+
+    animation: modalFade 0.3s ease;
+}
+
+@keyframes modalFade {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(20px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.seat-modal-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 24px;
+}
+
+.seat-modal-header h2 {
+
+    margin: 0;
+
+    font-size: 30px;
+
+    color: #222;
+}
+
+.seat-modal-header p {
+
+    margin-top: 8px;
+
+    color: #666;
+
+    font-size: 15px;
+}
+
+.close-seat-modal {
+
+    border: none;
+
+    background: transparent;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+    color: #666;
+
+    transition: 0.2s;
+}
+
+.close-seat-modal:hover {
+
+    color: #d32f2f;
+
+    transform: scale(1.1);
+}
+
+/* =========================
+   LEGEND
+========================= */
+
+.seat-legend {
+
+    display: flex;
+
+    gap: 24px;
+
+    margin-bottom: 24px;
+
+    flex-wrap: wrap;
+}
+
+.seat-legend div {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 14px;
+
+    color: #444;
+}
+
+.seat-box {
+
+    width: 18px;
+    height: 18px;
+
+    border-radius: 5px;
+}
+
+.available-seat {
+    background: #4caf50;
+}
+
+.occupied-seat {
+    background: #d32f2f;
+}
+
+.selected-seat {
+    background: #2196f3;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.seat-content {
+
+    display: flex;
+
+    gap: 30px;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+}
+
+/* =========================
+   AIRPLANE
+========================= */
+
+.airplane-container {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    background: #f7f9fc;
+
+    padding: 22px;
+
+    border-radius: 18px;
+
+    flex: 1;
+
+    min-width: 500px;
+
+    transform: scale(0.88);
+
+    transform-origin: top center;
+}
+
+.seat-row {
+
+    display: flex;
+
+    align-items: center;
+}
+
+.row-number {
+
+    width: 32px;
+
+    font-weight: bold;
+
+    color: #555;
+
+    font-size: 14px;
+}
+
+.seat-group {
+
+    display: flex;
+
+    align-items: center;
+}
+
+.seat-wrapper {
+
+    display: flex;
+
+    align-items: center;
+}
+
+.aisle {
+
+    width: 28px;
+}
+
+/* =========================
+   SEATS
+========================= */
+
+.seat {
+
+    width: 42px;
+    height: 42px;
+
+    margin: 4px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    background: #4caf50;
+
+    color: white;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.seat:hover {
+
+    transform: scale(1.06);
+
+    box-shadow:
+            0 4px 10px rgba(0,0,0,0.15);
+}
+
+.occupied {
+
+    background: #d32f2f;
+
+    cursor: not-allowed;
+}
+
+.selected {
+
+    background: #2196f3;
+}
+
+/* =========================
+   PASSENGER PANEL
+========================= */
+
+.passenger-panel {
+
+    width: 260px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+
+    background: #f7f9fc;
+
+    padding: 24px;
+
+    border-radius: 18px;
+
+    flex-shrink: 0;
+}
+
+.passenger-panel h3 {
+
+    margin: 0;
+
+    color: #222;
+
+    font-size: 22px;
+}
+
+.passenger-panel p {
+
+    margin: 0;
+
+    color: #555;
+
+    line-height: 1.4;
+}
+
+.passenger-panel strong {
+
+    color: #1976d2;
+}
+
+.passenger-panel input {
+
+    padding: 13px;
+
+    border-radius: 10px;
+
+    border: 1px solid #ccc;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: 0.2s;
+}
+
+.passenger-panel input:focus {
+
+    border-color: #2196f3;
+
+    box-shadow:
+            0 0 0 3px rgba(33,150,243,0.15);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.seat-modal-footer {
+
+    margin-top: 28px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+.selected-seat-text {
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    color: #444;
+}
+
+.confirm-seat-btn {
+
+    padding: 14px 24px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: linear-gradient(
+            135deg,
+            #2196f3,
+            #1976d2
+    );
+
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    font-size: 15px;
+
+    transition: 0.2s;
+}
+
+.confirm-seat-btn:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+            0 6px 15px rgba(33,150,243,0.35);
+}
+
+.confirm-seat-btn:disabled {
+
+    opacity: 0.5;
+
+    cursor: not-allowed;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1100px) {
+
+    .seat-content {
+
+        flex-direction: column;
+    }
+
+    .airplane-container {
+
+        min-width: 100%;
+
+        transform: scale(0.82);
+    }
+
+    .passenger-panel {
+
+        width: 100%;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .seat-modal {
+
+        width: 95%;
+
+        padding: 20px;
+    }
+
+    .seat-modal-header h2 {
+
+        font-size: 24px;
+    }
+
+    .airplane-container {
+
+        transform: scale(0.72);
+
+        padding: 18px;
+    }
+
+    .seat {
+
+        width: 38px;
+        height: 38px;
+
+        font-size: 12px;
+    }
+
+    .seat-modal-footer {
+
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .confirm-seat-btn {
+
+        width: 100%;
+    }
+}

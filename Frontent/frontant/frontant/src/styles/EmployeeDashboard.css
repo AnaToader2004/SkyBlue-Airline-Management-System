@@ -1,0 +1,234 @@
+.employee-page {
+
+    min-height: 100vh;
+
+    background:
+            linear-gradient(
+                    135deg,
+                    #f5f7fa,
+                    #e4ecfb
+            );
+
+    padding-bottom: 80px;
+}
+
+/* =========================
+   SECTION
+========================= */
+
+.dashboard-section {
+
+    width: 90%;
+
+    max-width: 1400px;
+
+    margin: 50px auto;
+}
+
+.section-header {
+
+    text-align: center;
+
+    margin-bottom: 40px;
+}
+
+.section-header h1 {
+
+    font-size: 42px;
+
+    color: #111;
+
+    margin-bottom: 10px;
+}
+
+.section-header p {
+
+    color: #666;
+
+    font-size: 17px;
+}
+
+/* =========================
+   FLIGHTS
+========================= */
+
+.flight-cards {
+
+    display: grid;
+
+    grid-template-columns:
+            repeat(
+                    auto-fit,
+                    minmax(320px, 1fr)
+            );
+
+    gap: 30px;
+}
+
+.flight-card {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 30px;
+
+    box-shadow:
+            0 10px 30px rgba(0,0,0,0.08);
+
+    transition: 0.25s;
+}
+
+.flight-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+            0 15px 40px rgba(0,0,0,0.12);
+}
+
+.flight-card h2 {
+
+    color: #ff4fa2;
+
+    margin-bottom: 20px;
+
+    font-size: 26px;
+}
+
+.flight-card p {
+
+    margin: 12px 0;
+
+    color: #555;
+
+    font-size: 15px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.reserve-seat-btn {
+
+    margin-top: 20px;
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    background:
+            linear-gradient(
+                    135deg,
+                    #42a5f5,
+                    #1976d2
+            );
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.reserve-seat-btn:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+            0 8px 18px rgba(25,118,210,0.3);
+}
+
+/* =========================
+   TICKETS
+========================= */
+
+.tickets-container {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 25px;
+}
+/* =========================
+   DASHBOARD BUTTONS
+========================= */
+
+.dashboard-buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+    margin-top: 25px;
+}
+
+.dashboard-buttons button {
+
+    padding: 14px 28px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    color: white;
+
+    transition: 0.25s;
+
+    background:
+            linear-gradient(
+                    135deg,
+                    #6C63FF,
+                    #42A5F5
+            );
+
+    box-shadow:
+            0 8px 18px
+            rgba(108,99,255,0.25);
+}
+
+.dashboard-buttons button:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+            0 12px 24px
+            rgba(108,99,255,0.35);
+}
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .section-header h1 {
+
+        font-size: 32px;
+    }
+
+    .flight-card {
+
+        padding: 22px;
+    }
+}

@@ -1,0 +1,151 @@
+/* =========================
+   MODAL OVERLAY
+========================= */
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background: rgba(0,0,0,0.55);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 999;
+}
+
+/* =========================
+   MODAL
+========================= */
+
+.modal {
+    background: white;
+    width: 500px;
+    max-width: 90%;
+
+    border-radius: 18px;
+
+    padding: 35px;
+
+    box-shadow:
+            0 10px 40px rgba(0,0,0,0.2);
+
+    animation: modalFade 0.25s ease;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.modal h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: #1e293b;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.modal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+.modal-form input,
+.modal-form select {
+    padding: 14px 16px;
+
+    border-radius: 10px;
+
+    border: 1px solid #dcdcdc;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.modal-form input:focus,
+.modal-form select:focus {
+    border-color: #1e88e5;
+
+    box-shadow:
+            0 0 0 3px rgba(30,136,229,0.15);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.modal-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+
+    margin-top: 15px;
+}
+
+.save-btn,
+.cancel-btn {
+    border: none;
+
+    padding: 12px 22px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+/* SAVE */
+
+.save-btn {
+    background: #1e88e5;
+    color: white;
+}
+
+.save-btn:hover {
+    background: #1565c0;
+}
+
+/* CANCEL */
+
+.cancel-btn {
+    background: #e0e0e0;
+    color: #333;
+}
+
+.cancel-btn:hover {
+    background: #cfcfcf;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes modalFade {
+
+    from {
+        opacity: 0;
+        transform: translateY(-20px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}

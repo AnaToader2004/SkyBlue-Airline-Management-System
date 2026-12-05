@@ -1,0 +1,127 @@
+{
+  "system_view": "System Overview",
+  "search_flights_info": "Search flights and information",
+  "user_management": "User Management",
+  "full_user_management": "Complete user administration",
+
+  "flight_overview": "Flight Overview",
+  "search_flights_airport_date": "Search flights by airport and date",
+
+  "ticket_reservation": "Ticket Reservation",
+  "select_flight_reserve": "Select a flight and reserve seats",
+
+  "available_seats": "Available seats",
+
+  "flight_full": "Flight Full",
+  "select_seat": "Select Seat",
+
+  "no_flights": "No flights available.",
+  "no_tickets": "No tickets available.",
+
+  "created_tickets": "Created Tickets",
+  "all_reserved_tickets": "All reserved tickets",
+
+  "export_tickets": "Export Tickets",
+  "export_tickets_formats": "Export tickets in different formats",
+
+  "export_csv": "Export CSV",
+  "export_json": "Export JSON",
+  "export_xml": "Export XML",
+  "export_doc": "Export DOC",
+
+  "flight_statistics": "Flight Statistics",
+  "view_flight_statistics": "View ticket and flight statistics",
+
+  "tickets_sold": "Tickets Sold",
+  "occupancy_rate": "Occupancy Rate",
+  "popular_destinations": "Popular Destinations",
+
+  "ticket_created_success": "Ticket created successfully!",
+  "ticket_updated_success": "Ticket updated successfully!",
+  "ticket_create_error": "Ticket creation error!",
+  "login": "Login",
+  "logout": "Logout",
+
+  "hero_title": "Welcome to SKYBLU",
+  "hero_description": "Discover the best flights to your favorite destinations.",
+
+  "search_flight": "Search Flight",
+  "departure_airport": "Departure airport",
+  "arrival_airport": "Arrival airport",
+  "search": "Search",
+  "flight": "Flight",
+  "departure": "Departure",
+  "arrival": "Arrival",
+  "price": "Price",
+  "status": "Status",
+
+  "email": "Email",
+  "password": "Password",
+  "back_home": "Back to homepage",
+  "login_subtitle": "Access your SKYBlu account",
+  "login_hero_text": "Easier journeys, unforgettable experiences.",
+
+  "all_users": "All Users",
+  "administrators": "Administrators",
+  "managers": "Managers",
+  "employees": "Employees",
+  "add_user": "Add User",
+  "username": "Username",
+  "phone": "Phone",
+  "role": "Role",
+  "actions": "Actions",
+  "edit": "Edit",
+  "delete": "Delete",
+  "export_users_csv": "Export Users CSV",
+
+  "edit_user": "Edit User",
+  "create_user": "Create User",
+
+  "phone_placeholder": "Phone number (+407...)",
+
+  "administrator": "ADMINISTRATOR",
+  "manager": "MANAGER",
+  "employee": "EMPLOYEE",
+
+
+  "save": "Enregistrer",
+  "cancel": "Annuler",
+
+  "flight_number": "Flight Number",
+  "departure_time": "Departure Time",
+  "arrival_time": "Arrival Time",
+
+  "flight_management": "Flight Management",
+  "full_flight_management": "Complete flight administration",
+
+  "export_flights": "Export Flights",
+  "export_flights_formats": "Export the flights list in different formats",
+
+  "view_flight_statistics_only": "View statistics about flights",
+
+  "add_flight": "Add Flight",
+  "flight_number_short": "Flight No.",
+  "seats": "Seats",
+
+  "passenger": "Passenger",
+  "seat": "Seat",
+  "sold": "SOLD",
+  "cancelled": "CANCELLED",
+
+  "edit_ticket": "Edit Ticket",
+  "available": "Available",
+  "occupied": "Occupied",
+  "selected": "Selected",
+
+  "ticket_details": "Ticket Details",
+
+  "selected_seat": "Selected Seat",
+
+  "passenger_name": "Passenger Name",
+
+  "select_a_seat": "Select a seat",
+
+  "save_changes": "Save Changes",
+
+  "confirm_ticket": "Confirm Ticket"
+}

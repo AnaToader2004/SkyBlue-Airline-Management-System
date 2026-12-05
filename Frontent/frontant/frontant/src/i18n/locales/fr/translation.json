@@ -1,0 +1,127 @@
+{
+  "system_view": "Vue du système",
+  "search_flights_info": "Rechercher des vols et des informations",
+  "user_management": "Gestion des utilisateurs",
+  "full_user_management": "Administration complète des utilisateurs",
+
+  "flight_overview": "Vue des vols",
+  "search_flights_airport_date": "Rechercher des vols par aéroport et date",
+
+  "ticket_reservation": "Réservation de billets",
+  "select_flight_reserve": "Sélectionnez un vol et réservez des places",
+
+  "available_seats": "Places disponibles",
+
+  "flight_full": "Vol complet",
+  "select_seat": "Sélectionner un siège",
+
+  "no_flights": "Aucun vol disponible.",
+  "no_tickets": "Aucun billet disponible.",
+
+  "created_tickets": "Billets créés",
+  "all_reserved_tickets": "Tous les billets réservés",
+
+  "export_tickets": "Exporter les billets",
+  "export_tickets_formats": "Exporter les billets dans différents formats",
+
+  "export_csv": "Exporter CSV",
+  "export_json": "Exporter JSON",
+  "export_xml": "Exporter XML",
+  "export_doc": "Exporter DOC",
+
+  "flight_statistics": "Statistiques des vols",
+  "view_flight_statistics": "Voir les statistiques des vols et billets",
+
+  "tickets_sold": "Billets vendus",
+  "occupancy_rate": "Taux d'occupation",
+  "popular_destinations": "Destinations populaires",
+
+  "ticket_created_success": "Billet créé avec succès !",
+  "ticket_updated_success": "Billet modifié avec succès !",
+  "ticket_create_error": "Erreur lors de la création du billet !",
+
+  "login": "Connexion",
+  "logout": "Déconnexion",
+
+  "hero_title": "Bienvenue chez SKYBLU",
+  "hero_description": "Découvrez les meilleurs vols vers vos destinations préférées.",
+
+  "search_flight": "Rechercher un vol",
+  "departure_airport": "Aéroport de départ",
+  "arrival_airport": "Aéroport d'arrivée",
+  "search": "Rechercher",
+  "flight": "Vol",
+  "departure": "Départ",
+  "arrival": "Arrivée",
+  "price": "Prix",
+  "status": "Statut",
+
+  "email": "Email",
+  "password": "Mot de passe",
+  "back_home": "Retour à la page principale",
+  "login_subtitle": "Accédez à votre compte SKYBlu",
+  "login_hero_text": "Des voyages plus faciles, des expériences inoubliables.",
+
+  "all_users": "Tous les utilisateurs",
+  "administrators": "Administrateurs",
+  "managers": "Managers",
+  "employees": "Employés",
+  "add_user": "Ajouter un utilisateur",
+  "username": "Nom d'utilisateur",
+  "phone": "Téléphone",
+  "role": "Rôle",
+  "actions": "Actions",
+  "edit": "Modifier",
+  "delete": "Supprimer",
+  "export_users_csv": "Exporter les utilisateurs CSV",
+
+  "edit_user": "Modifier l'utilisateur",
+  "create_user": "Créer un utilisateur",
+
+  "phone_placeholder": "Numéro de téléphone (+407...)",
+
+  "administrator": "ADMINISTRATEUR",
+  "manager": "MANAGER",
+  "employee": "EMPLOYÉ",
+
+  "save": "Enregistrer",
+  "cancel": "Annuler",
+
+  "flight_number": "Numéro du vol",
+  "departure_time": "Heure de départ",
+  "arrival_time": "Heure d'arrivée",
+
+  "flight_management": "Gestion des vols",
+  "full_flight_management": "Administration complète des vols",
+
+  "export_flights": "Exporter les vols",
+  "export_flights_formats": "Exporter la liste des vols dans différents formats",
+
+  "view_flight_statistics_only": "Voir les statistiques des vols",
+
+  "add_flight": "Ajouter un vol",
+  "flight_number_short": "N° Vol",
+  "seats": "Places",
+
+  "passenger": "Passager",
+  "seat": "Place",
+  "sold": "VENDU",
+  "cancelled": "ANNULÉ",
+
+  "edit_ticket": "Modifier le billet",
+  "available": "Libre",
+  "occupied": "Occupé",
+  "selected": "Sélectionné",
+
+  "ticket_details": "Détails du billet",
+
+  "selected_seat": "Place sélectionnée",
+
+  "passenger_name": "Nom du passager",
+
+  "select_a_seat": "Sélectionnez une place",
+
+  "save_changes": "Enregistrer les modifications",
+
+  "confirm_ticket": "Confirmer le billet"
+}

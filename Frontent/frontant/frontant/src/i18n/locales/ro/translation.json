@@ -1,0 +1,128 @@
+{
+  "system_view": "Vizualizare Sistem",
+  "search_flights_info": "Caută informații și zboruri",
+  "user_management": "Gestionare Utilizatori",
+  "full_user_management": "Administrare completă utilizatori",
+
+  "flight_overview": "Vizualizare Zboruri",
+  "search_flights_airport_date": "Caută zboruri după aeroport și dată",
+
+  "ticket_reservation": "Rezervare Bilete",
+  "select_flight_reserve": "Selectează un zbor și rezervă locuri",
+
+  "available_seats": "Locuri disponibile",
+
+  "flight_full": "Zbor Complet",
+  "select_seat": "Selectează Loc",
+
+  "no_flights": "Nu există zboruri.",
+  "no_tickets": "Nu există bilete.",
+
+  "created_tickets": "Bilete Create",
+  "all_reserved_tickets": "Toate biletele rezervate",
+
+  "export_tickets": "Export Bilete",
+  "export_tickets_formats": "Exportă biletele în diferite formate",
+
+  "export_csv": "Export CSV",
+  "export_json": "Export JSON",
+  "export_xml": "Export XML",
+  "export_doc": "Export DOC",
+
+  "flight_statistics": "Statistici Zboruri",
+  "view_flight_statistics": "Vizualizează statistici despre bilete și zboruri",
+
+  "tickets_sold": "Bilete Vândute",
+  "occupancy_rate": "Rată Ocupare",
+  "popular_destinations": "Destinații Populare",
+
+  "ticket_created_success": "Bilet creat cu succes!",
+  "ticket_updated_success": "Bilet editat cu succes!",
+  "ticket_create_error": "Eroare creare bilet!",
+
+  "login": "Autentificare",
+  "logout": "Deconectare",
+
+  "hero_title": "Bine ai venit la SKYBLU",
+  "hero_description": "Descoperă cele mai bune zboruri către destinațiile tale preferate.",
+
+  "search_flight": "Caută un zbor",
+  "departure_airport": "Aeroport plecare",
+  "arrival_airport": "Aeroport sosire",
+  "search": "Caută",
+  "flight": "Zbor",
+  "departure": "Plecare",
+  "arrival": "Sosire",
+  "price": "Preț",
+  "status": "Status",
+
+  "email": "Email",
+  "password": "Parolă",
+  "back_home": "Înapoi la pagina principală",
+  "login_subtitle": "Accesează contul tău SKYBlu",
+  "login_hero_text": "Călătorii mai ușoare, experiențe de neuitat.",
+
+  "all_users": "Toți Utilizatorii",
+  "administrators": "Administratori",
+  "managers": "Manageri",
+  "employees": "Angajați",
+  "add_user": "Adaugă Utilizator",
+  "username": "Username",
+  "phone": "Telefon",
+  "role": "Rol",
+  "actions": "Acțiuni",
+  "edit": "Editare",
+  "delete": "Ștergere",
+  "export_users_csv": "Export Utilizatori CSV",
+
+  "edit_user": "Editare utilizator",
+  "create_user": "Creare utilizator",
+
+  "phone_placeholder": "Număr telefon (+407...)",
+
+  "administrator": "ADMINISTRATOR",
+  "manager": "MANAGER",
+  "employee": "ANGAJAT",
+
+  "save": "Salvează",
+  "cancel": "Anulează",
+
+  "flight_number": "Număr zbor",
+  "departure_time": "Ora plecare",
+  "arrival_time": "Ora sosire",
+
+  "flight_management": "Gestionare Zboruri",
+  "full_flight_management": "Administrare completă zboruri",
+
+  "export_flights": "Export Zboruri",
+  "export_flights_formats": "Exportă lista zborurilor în diferite formate",
+
+  "view_flight_statistics_only": "Vizualizează statistici despre zboruri",
+
+  "add_flight": "Adaugă Zbor",
+  "flight_number_short": "Nr. Zbor",
+  "seats": "Locuri",
+
+  "passenger": "Pasager",
+  "seat": "Loc",
+  "sold": "VÂNDUT",
+  "cancelled": "ANULAT",
+
+  "edit_ticket": "Editează Bilet",
+  "available": "Liber",
+  "occupied": "Ocupat",
+  "selected": "Selectat",
+
+  "ticket_details": "Detalii Bilet",
+
+  "selected_seat": "Loc selectat",
+
+  "passenger_name": "Nume pasager",
+
+  "select_a_seat": "Selectează un loc",
+
+  "save_changes": "Salvează Modificări",
+
+  "confirm_ticket": "Confirmă Bilet"
+
+}

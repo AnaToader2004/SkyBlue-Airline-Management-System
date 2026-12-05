@@ -1,0 +1,175 @@
+/* =========================
+   USER MANAGER
+========================= */
+
+.users-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* =========================
+   FILTER
+========================= */
+
+.filter-select {
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: 1px solid #dcdcdc;
+    font-size: 15px;
+    outline: none;
+    background: white;
+    min-width: 220px;
+    transition: 0.3s;
+}
+
+.filter-select:focus {
+    border-color: #1e88e5;
+    box-shadow: 0 0 0 3px rgba(30,136,229,0.15);
+}
+
+/* =========================
+   ADD BUTTON
+========================= */
+
+.add-user-btn {
+    background: #1e88e5;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.add-user-btn:hover {
+    background: #1565c0;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.table-container {
+    overflow-x: auto;
+}
+
+.flight-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.06);
+}
+
+.flight-table thead {
+    background: #f5f7fb;
+}
+
+.flight-table th {
+    padding: 16px;
+    text-align: left;
+    font-size: 14px;
+    color: #555;
+    font-weight: 700;
+}
+
+.flight-table td {
+    padding: 16px;
+    border-top: 1px solid #f1f1f1;
+    font-size: 15px;
+}
+
+.flight-table tr:hover {
+    background: #fafafa;
+}
+
+/* =========================
+   ROLE BADGES
+========================= */
+
+.role-badge {
+    padding: 7px 14px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    color: white;
+}
+
+.role-badge.ADMINISTRATOR {
+    background: #e53935;
+}
+
+.role-badge.MANAGER {
+    background: #fb8c00;
+}
+
+.role-badge.ANGAJAT {
+    background: #43a047;
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.edit-btn,
+.delete-btn {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 0 5px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.edit-btn {
+    background: #1e88e5;
+    color: white;
+}
+
+.edit-btn:hover {
+    background: #1565c0;
+}
+
+.delete-btn {
+    background: #e53935;
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #c62828;
+}
+
+/* =========================
+   EXPORT BUTTON
+========================= */
+
+.dashboard-buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.dashboard-buttons button {
+    background: #0d47a1;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.dashboard-buttons button:hover {
+    background: #08306b;
+    transform: translateY(-2px);
+}

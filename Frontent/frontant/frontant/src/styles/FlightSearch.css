@@ -1,0 +1,64 @@
+.search-container{
+    padding:60px;
+}
+
+.search-container h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#49b6ff;
+}
+
+.search-box{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    margin-bottom:40px;
+    flex-wrap:wrap;
+}
+
+.search-box input{
+    padding:14px;
+    width:220px;
+
+    border:2px solid #7fe7dc;
+    border-radius:12px;
+
+    font-size:16px;
+}
+
+.search-box button{
+    padding:14px 24px;
+
+    border:none;
+    border-radius:12px;
+
+    background:#49b6ff;
+    color:white;
+
+    cursor:pointer;
+}
+
+.flights-list{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.flight-card{
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.flight-card h3{
+    color:#ff7ac8;
+    margin-bottom:15px;
+}
+
+.flight-card p{
+    margin:8px 0;
+}

@@ -1,0 +1,74 @@
+.flight-card {
+
+    background: white;
+
+    border-radius: 25px;
+
+    padding: 25px;
+
+    width: 320px;
+
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+
+    transition: 0.2s;
+}
+
+.flight-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.flight-card-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+.flight-card-header h2 {
+
+    font-size: 22px;
+
+    color: #4aa8ff;
+}
+
+.flight-status {
+
+    background: linear-gradient(
+            135deg,
+            #66cfff,
+            #ffb6d9
+    );
+
+    color: white;
+
+    padding: 8px 14px;
+
+    border-radius: 15px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+.flight-card-body {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.flight-card-body p {
+
+    color: #555;
+
+    font-size: 16px;
+}
